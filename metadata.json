@@ -1,0 +1,5 @@
+{
+  "name": "LTL Commander",
+  "description": "A high-fidelity visualization of natural language to Linear Temporal Logic (LTL) translation for robot task specification.",
+  "requestFramePermissions": []
+}
